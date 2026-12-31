@@ -1,0 +1,15 @@
+[package]
+name = "registry"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+commander-core.workspace = true
+disk_space.workspace = true
+
+[dev-dependencies]
+blake3.workspace = true
+module-api.workspace = true
+serde_json.workspace = true
+tempfile.workspace = true

@@ -1,0 +1,32 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/module-api",
+  "crates/core",
+  "crates/platform-windows",
+  "crates/registry",
+  "crates/modules/disk-space",
+  "crates/ffi",
+  "xtask",
+]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+license = "MIT"
+
+[workspace.dependencies]
+anyhow = "1"
+blake3 = "1.5"
+module-api = { path = "crates/module-api" }
+commander-core = { path = "crates/core" }
+platform-windows = { path = "crates/platform-windows" }
+registry = { path = "crates/registry" }
+disk_space = { path = "crates/modules/disk-space" }
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tempfile = "3"
+tokio = { version = "1", features = ["rt-multi-thread", "sync", "time"] }
+toml = "0.8"
+uuid = { version = "1", features = ["v4"] }

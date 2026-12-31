@@ -1,0 +1,17 @@
+id = "disk-space"
+name_key = "module.disk_space.name"
+version = "0.1.0"
+api_version = 1
+platforms = ["windows"]
+permissions = ["fs-read"]
+cost = "free"
+
+[ui]
+route = "/modules/disk-space"
+icon = "folder_duplicates"
+
+[[actions]]
+id = "find_duplicates"
+label_key = "module.disk_space.action.find_duplicates.label"
+description_key = "module.disk_space.action.find_duplicates.description"
+default_mode = "preview"

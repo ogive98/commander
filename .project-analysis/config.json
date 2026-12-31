@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "project": "commander",
+  "updatedAt": "2026-12-21",
+  "methodology": {
+    "confirmed": true,
+    "validationCadence": "une étape courte validée à la fois ; étape 3 (prototype) validée avant l'étape 4 ; un module à la fois ensuite",
+    "deliverableFormat": "à chaque étape : ce qui fonctionne, ce qui n'est pas vérifié, ce qui reste à faire ; livrable complet pour l'architecture et le prototype",
+    "rules": [
+      "distinguer faits, hypothèses, propositions et estimations",
+      "signaler limites et risques avant de coder",
+      "ne jamais simuler une fonctionnalité",
+      "vérifier les licences pour un usage commercial",
+      "tester suppressions, annulation, chiffrement et métadonnées",
+      "intégration continue, erreurs explicites, documentation par module",
+      "français ; identifiants techniques en anglais kebab-case"
+    ]
+  },
+  "git": {
+    "configured": true,
+    "repository": "C:\\Users\\admin\\Documents\\Toolbox",
+    "createdByPlugin": true,
+    "defaultBranch": "main",
+    "remote": "",
+    "pushBranch": "",
+    "commitWhen": "sur demande explicite uniquement",
+    "commitStyle": "type: résumé court à l'impératif",
+    "pushWhen": "sur demande explicite uniquement, après configuration d'un remote",
+    "memoryTracked": true
+  },
+  "handoff": {
+    "configured": true,
+    "trigger": "/reprise à tout moment ; proposition spontanée en session longue ou fin de jalon",
+    "format": "standard (environ une page)"
+  },
+  "coding": {
+    "agreed": true,
+    "agreedAt": "2026-12-21"
+  },
+  "ready": true,
+  "missing": []
+}

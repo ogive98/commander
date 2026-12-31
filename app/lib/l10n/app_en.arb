@@ -1,0 +1,154 @@
+{
+  "@@locale": "en",
+  "appTitle": "Commander",
+  "modulesSubtitle": "Built-in tools, run locally.",
+  "moduleDiskSpaceName": "Disk space",
+  "diskSpaceFindDuplicatesLabel": "Find duplicates",
+  "diskSpaceFindDuplicatesDescription": "Scans a folder and finds identical files by content. Preview only, nothing is deleted.",
+  "permissionsLabel": "Permissions",
+  "permissionFsRead": "Read-only access to the chosen folder",
+  "costFree": "Free",
+  "costLabel": "License",
+  "versionLabel": "Version {version}",
+  "@versionLabel": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "openModule": "Open",
+  "backToModules": "Back to modules",
+  "updatesTitle": "Update check",
+  "updatesNotImplemented": "Not implemented in the prototype (no network call is made).",
+  "duplicatesPageTitle": "Find duplicates",
+  "previewOnlyNotice": "Preview only: files are read, never deleted or modified.",
+  "folderSectionTitle": "Folder to scan",
+  "chooseFolder": "Choose a folder",
+  "changeFolder": "Change",
+  "noFolderSelected": "No folder selected",
+  "folderDialogTitle": "Choose the folder to scan",
+  "startScan": "Scan",
+  "cancelScan": "Cancel",
+  "newScan": "New scan",
+  "scanning": "Scanning…",
+  "cancelRequested": "Cancellation requested…",
+  "statusIdle": "Ready.",
+  "stageDiscover": "Walking the folder tree",
+  "stageHash": "Hashing with BLAKE3",
+  "stageDone": "Done",
+  "progressBytes": "{processed} / {total}",
+  "@progressBytes": {
+    "placeholders": {
+      "processed": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "resultTitle": "Preview result",
+  "noDuplicatesFound": "No duplicates found ({files} files scanned).",
+  "@noDuplicatesFound": {
+    "placeholders": {
+      "files": {
+        "type": "int"
+      }
+    }
+  },
+  "duplicatesFound": "{groups} duplicate group(s), {files} files involved, {bytes} reclaimable.",
+  "@duplicatesFound": {
+    "placeholders": {
+      "groups": {
+        "type": "int"
+      },
+      "files": {
+        "type": "int"
+      },
+      "bytes": {
+        "type": "String"
+      }
+    }
+  },
+  "scanStats": "{scanned} files scanned · {hashed} hashed · {skipped} skipped · {candidates} same-size groups",
+  "@scanStats": {
+    "placeholders": {
+      "scanned": {
+        "type": "int"
+      },
+      "hashed": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      },
+      "candidates": {
+        "type": "int"
+      }
+    }
+  },
+  "groupsTitle": "Duplicate groups",
+  "groupSummary": "{count} identical files · {size} each · {reclaimable} reclaimable",
+  "@groupSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "size": {
+        "type": "String"
+      },
+      "reclaimable": {
+        "type": "String"
+      }
+    }
+  },
+  "planReference": "Plan: {planRef}",
+  "@planReference": {
+    "placeholders": {
+      "planRef": {
+        "type": "String"
+      }
+    }
+  },
+  "scanCancelled": "Scan cancelled. No file was modified.",
+  "scanFailed": "Scan failed: {error}",
+  "@scanFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "startupFailedTitle": "Unable to start Commander",
+  "startupFailedMessage": "The local kernel could not be initialized: {error}",
+  "@startupFailedMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "notFoundTitle": "Page not found",
+  "notFoundMessage": "Unknown route: {location}",
+  "@notFoundMessage": {
+    "placeholders": {
+      "location": {
+        "type": "String"
+      }
+    }
+  },
+  "moduleUnavailable": "This module is registered but has no screen in the prototype.",
+  "pickFolderFailed": "Could not open the folder picker: {error}",
+  "@pickFolderFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "unitBytes": "B",
+  "unitKilobytes": "KB",
+  "unitMegabytes": "MB",
+  "unitGigabytes": "GB"
+}
